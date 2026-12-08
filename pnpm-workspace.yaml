@@ -3,4 +3,4 @@ allowBuilds:
   esbuild: true
 overrides:
   "socket.io@4.8.1>engine.io": "6.6.7"
-  "shell-quote": "1.9.0"
+  "shell-quote": "1.11.0"
