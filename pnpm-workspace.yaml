@@ -5,3 +5,4 @@ overrides:
   "socket.io@4.8.1>engine.io": "6.6.7"
   "shell-quote": "1.11.0"
   "cross-spawn": "6.0.8"
+  "immutable": "3.8.4"
